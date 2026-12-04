@@ -9,7 +9,7 @@
   "author": "zbryikt",
   "license": "MIT",
   "dependencies": {
-    "@plotdb/srcbuild": "^0.0.70",
+    "@plotdb/srcbuild": "^0.1.13",
     "fedep": "1.7.3",
     "livescript": "^1.6.0"
   }
