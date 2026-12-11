@@ -1,5 +1,9 @@
 # Change Logs
 
+## v0.0.5
+
+ - add `styles`: style presets for the makechart style panel - default, grid ( array anchors ) and dark ( dark background )
+
 ## v0.0.4
 
  - add `tabinfo`: descriptions ( en / zh-TW ) of the config sections, shown on the section tabs in the makechart style panel ( needs @plotdb/chart >= 3.17.0 )
