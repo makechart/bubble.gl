@@ -486,15 +486,12 @@ mod = function(o) {
         }
       };
     },
-    // 樣式預設集: 網站先把設定重設成預設值, 再深度合併 config. 所以只寫跟預設不同的部分
+    // 樣式預設集: 網站先把設定重設成預設值, 再深度合併 config. 所以只寫跟預設不同的部分.
+    // circular 截圖跟預設 ( orbit ) 看不出差別, center 各類別混在一起, 都不列
     styles: [
       {id: 'default', name: {en: "Default", "zh-TW": "預設"}, config: {}},
-      // 各類別排在固定的圓環上, 不轉動
-      {id: 'ring', name: {en: "Ring", "zh-TW": "圓環"}, config: {dynamics: {anchor: 'circular'}}},
       // 各類別排成格狀, 方便兩兩比較
       {id: 'grid', name: {en: "Grid", "zh-TW": "格狀"}, config: {dynamics: {anchor: 'array'}}},
-      // 全部擠在中間, 泡泡貼緊成一團, 看整體的組成
-      {id: 'cluster', name: {en: "Cluster", "zh-TW": "聚集"}, config: {dynamics: {anchor: 'center'}, bubble: {padding: 2}}},
       // 深色背景, 色塊更亮眼
       {id: 'dark', name: {en: "Dark", "zh-TW": "深色"}, config: {background: '#141a22'}}
     ],

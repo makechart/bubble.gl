@@ -2,7 +2,7 @@
 
 ## v0.0.5
 
- - add `styles`: style presets for the makechart style panel - default, ring ( circular anchors ), grid ( array anchors ), cluster ( all in the center, tighter padding ) and dark ( dark background )
+ - add `styles`: style presets for the makechart style panel - default, grid ( array anchors ) and dark ( dark background )
 
 ## v0.0.4
 
